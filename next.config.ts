@@ -1,6 +1,6 @@
 import type { NextConfig } from "next";
 
-const repoName = "LLM_dialogue";
+const repoName = "multi_model_webpage";
 
 const nextConfig: NextConfig = {
   output: "export",
